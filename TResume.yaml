@@ -1,0 +1,144 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.6/schema.json
+cv:
+  name: Tanvica Samudrala
+  location: Bloomington, IN
+  email: tasamud@iu.edu
+  phone: +1 (930)-333 5882
+  social_networks:
+    - network: LinkedIn
+      username: tanvicasamudrala
+    - network: GitHub
+      username: Tanvi1505
+      
+  sections:
+    education:
+      - institution: Indiana University
+        area: Data Science
+        degree: Master of Science
+        start_date: 2024-08
+        end_date: 2026-05
+        location: Bloomington, IN
+        highlights: 
+          - "GPA: 3.6/4.0"
+          - "Coursework: Applied Machine Learning, Statistics, Applied Database Technologies, Data Visualization, Social Media Mining, Knowledge Graphs, Large Language Models"
+      - institution: GITAM University
+        area: Computer Science and Engineering (Minor in Data Science)
+        degree: Bachelor of Technology
+        start_date: 2020-08
+        end_date: 2024-04
+        location: Bengaluru, India
+        highlights:
+          - "GPA: 8.71/10.0"
+
+    experience:
+      - company: Project 990
+        position: Machine Learning Research Assistant
+        start_date: 2025-01
+        end_date: present
+        location: Bloomington, IN
+        highlights:
+          - Designed a zero-shot semantic classification system for 180,000 nonprofit mission statements from IRS 990-EZ filings using pretrained transformer models, operating without labeled data
+          - Applied a BART-based Natural Language Inference model to identify organizations aligned with research objectives, validating keyword-guided signals across noisy, multi-field text inputs
+          - Built an end-to-end Python analytics and visualization pipeline over thousands of grant records, producing interpretable Plotly dashboards that revealed strategic funding patterns
+
+      - company: Relief Commissioner's Office, Government of Uttar Pradesh
+        position: Data Analytics Specialist
+        start_date: 2023-08
+        end_date: 2023-11
+        location: Remote
+        highlights:
+          - Built predictive models over 20,000+ rainfall and hydrology records using Random Forest and ARIMA, enabling 35% faster flood evacuation warnings under real-world operational constraints
+          - Designed end-to-end data pipelines and executive Tableau dashboards with automated Python validation, achieving 92.7% data accuracy and reducing manual processing effort by 85%
+
+      - company: GITAM University
+        position: Deep Learning Research Assistant
+        start_date: 2022-07
+        end_date: 2022-11
+        location: Bengaluru, India
+        highlights:
+          - Benchmarked and automated training across 10+ hyperparameter configurations for CNN models using TensorFlow and MLflow, improving convergence stability by 34% and reducing training time by 67%
+    projects:
+      - name: '[AgentiveMed - Multi-Agent Medical Research Project](https://github.com/)'
+        start_date: 2024-08
+        end_date: present
+        highlights:
+          - Performed supervised fine-tuning of LLaMA-3 using LoRA adapters on 125,000+ Alzheimer's research papers on HPC clusters, learning domain-specific representations for downstream medical tasks
+          - Built a custom retrieval-augmented generation system using BioMistral for question answering, integrating fine-tuned outputs with a knowledge graph to improve grounding and factual accuracy
+
+      - name: "[Financial Sentiment Intelligence System](https://github.com/Tanvi1505/Financial-Sentiment-Intelligence-System)"
+        start_date: 2025-02
+        end_date: 2025-04
+        highlights:
+          - Built an NLP pipeline over 207,000+ Reddit posts using RoBERTa embeddings and Top2Vec to study relationships between retail sentiment and stock price movements
+          - Applied Granger causality and statistical hypothesis testing across a 39-month dataset, demonstrating sentiment's limitations as a predictive trading signal with 95% confidence
+
+      - name: "[Formula 1 Race Analytics Dashboard](https://github.com/Tanvi1505/f1-streamlit-app)"
+        start_date: 2025-03
+        end_date: 2025-05
+        highlights:
+          - Built a multi-page Streamlit app with FastAPI backend and caching, created 10+ interactive visualizations, and reduced data load time from 8 seconds to 4 seconds
+
+
+    skills:
+      - label: Programming Languages
+        details: Python, R, SQL, Scala, Bash
+      - label: Machine Learning & AI
+        details: LLMs, Transformers, Supervised Fine-Tuning, LoRA, NLP, Hugging Face, Knowledge Graphs, PyTorch, TensorFlow, XGBoost, Time Series Forecasting, Causal Inference
+      - label: ML Systems & Engineering
+        details: Pandas, NumPy, ETL Pipelines, FastAPI, Flask, Docker, Git, Airflow, Jupyter, HPC Environments
+      - label: Visualization & Data Stores
+        details: Matplotlib, Seaborn, Streamlit, Tableau, Snowflake, PostgreSQL, MySQL, MongoDB
+
+    certifications:
+      - bullet: Google Data Analytics Professional Certificate, Coursera
+      - bullet: Generative AI Fundamentals Specialization, Coursera
+
+#    patents:
+#      - number: Adaptive Quantization for Neural Network Inference on Edge Devices (US Patent 11,234,567)
+#      - number: Dynamic Sparsity Patterns for Efficient Transformer Attention (US Patent 11,345,678)
+#      - number: Hardware-Aware Neural Architecture Search Method (US Patent 11,456,789)
+
+design:
+  theme: engineeringresumes
+  page:
+    size: us-letter
+    top_margin: 0.5in
+    bottom_margin: 0.5in
+    left_margin: 0.5in
+    right_margin: 0.5in
+    show_top_note: false
+    show_footer: false
+  header:
+    space_below_name: 0.2cm
+    space_below_connections: 0.2cm
+  section_titles:
+    space_above: 0.2cm
+    space_below: 0.1cm
+  sections:
+    space_between_regular_entries: 0.1cm
+    space_between_text_based_entries: 0.1cm
+  typography:
+    alignment: left
+    font_size:
+      connections: 9pt   # Smaller font for header info
+
+locale:
+  language: english
+  present: Present
+  month_abbreviations:
+    - Jan
+    - Feb
+    - Mar
+    - Apr
+    - May
+    - Jun
+    - Jul
+    - Aug
+    - Sep
+    - Oct
+    - Nov
+    - Dec
+
+settings:
+  current_date: "2025-12-28"
+  bold_keywords: []
